@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow">
+  <title>Privacy policy — AutoFill</title>
+  <style>
+    :root { color-scheme: light; font: 16px/1.65 system-ui, sans-serif; color: #20243a; background: #f5f6fb; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-width: 820px; margin: 32px auto; padding: 32px; background: #fff; border: 1px solid #e4e6ef; border-radius: 18px; }
+    h1, h2 { line-height: 1.25; }
+    h1 { margin-top: 0; }
+    h2 { margin-top: 28px; font-size: 20px; }
+    a { color: #4338ca; }
+    @media (max-width: 600px) { main { margin: 12px; padding: 20px; } }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Privacy policy</h1>
+  <p>Effective date: December 3, 2026<br>Publisher: Auto Fill<br>Privacy and support contact: <a href="mailto:autofillvn@gmail.com">autofillvn@gmail.com</a></p>
+
+  <h2>What AutoFill does</h2>
+  <p>AutoFill generates synthetic test values and fills supported fields on the active Chrome tab after the user clicks Auto fill. It does not automatically submit forms.</p>
+
+  <h2>Data processed on your device</h2>
+  <p>When you use <strong>Auto fill</strong>, the extension reads supported field metadata from the active page, including labels, names, IDs, placeholders, input types, constraints and whether a field already contains data. It uses this information locally to classify fields and generate compatible values. Auto fill does not send page contents, field values or generated values to AutoFill servers.</p>
+  <p>The separate, user-initiated VIP <strong>AI fill</strong> action may send labels and bounded technical metadata for eligible editable single-line input fields (such as field name, ID, input type, constraints, accessible format hints and form context) to AutoFill's Worker, which calls Gemini Flash-Lite using a server-side key. Textareas use local generated text capped at 255 characters; their content and metadata are not sent to AI. Password fields, checkboxes, radio buttons and dropdowns also stay local. If you save a Groq API key, AI fill sends eligible single-line input metadata directly to Groq first and uses the AutoFill Worker only if the Groq request fails or is rate-limited. Current field values and page HTML are not sent for AI suggestions. Your Groq key is stored in your Chrome profile and sent only to Groq; it is not sent to AutoFill. Gemini Free Tier data may be used by Google to improve its products under Google's terms; AI providers may process request data under their own terms and retention policies. AI availability depends on provider quotas; local Auto fill remains available.</p>
+  <p>Generated values, including synthetic passwords, are inserted into the page and are not saved by AutoFill as a fill profile. If you submit the form, the website receives the submitted values under that website's practices.</p>
+  <p>Preferences, trial state, custom field rules and legacy local workspace records are stored in the browser profile. Custom rules may contain DOM attribute values entered by the user. Legacy workspace records can contain values previously stored by the user; a VIP export can include those records and custom rules. The file leaves the browser only when the user chooses to save or share it. AutoFill does not provide cloud sync or analytics.</p>
+  <p>A non-exportable device key and signed VIP license credential are stored locally to support offline license checks. Clearing extension/browser data can remove them and prevent activation using a newly generated device key. Trial state is local and may reset if extension data is cleared or the extension is reinstalled.</p>
+
+  <h2>VIP purchase and activation</h2>
+  <p>PayPal handles checkout. AutoFill does not receive or store payment-card details. PayPal sends a completed-payment notification to the license service for license issuance. The service processes payer email, payment reference, amount/currency and event identifiers. Its license database stores hashes of the purchase email and payment reference, a license identifier, device-key thumbprint, issue/activation timestamps and a short-lived keyed hash of the verification code; it does not store the raw verification code or raw purchase email in that database.</p>
+  <p>If you request activation, the purchase email, short-lived verification code and device public-key proof are sent over HTTPS to the AutoFill license service. Resend delivers the verification email. Codes expire after 10 minutes and verification attempts and resend frequency are limited. Cloudflare Workers and D1 provide the license service and database; Resend sends activation emails; PayPal processes checkout and sends payment notifications. These providers handle data needed for their services under their own terms and policies: <a href="https://policies.google.com/privacy">Google</a>, <a href="https://groq.com/privacy-policy/">Groq</a>, <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>, <a href="https://resend.com/legal/privacy-policy">Resend</a> and <a href="https://www.paypal.com/us/legalhub/privacy-full">PayPal</a>.</p>
+  <p>Page HTML, current field values and generated values are not sent to the license service, Groq or Gemini. The extension sends purchase and activation information only when the user requests VIP activation. An activated signed license is checked locally and can be used offline.</p>
+
+  <h2>Purpose, sharing and retention</h2>
+  <p>Local data is used only for autofill, preferences, transfer and licensing. AutoFill does not sell user data or use it for personalized advertising. During AI fill, the limited field metadata described above is sent to the selected AI provider. No analytics service is included. The use and transfer of information received from the extension comply with the Chrome Web Store User Data Policy, including its Limited Use requirements. Data is shared only with service providers needed to deliver the requested feature: Google Gemini, Groq, Cloudflare, Resend and PayPal, as described above.</p>
+  <p>Local data remains in the browser profile until removed through Chrome or extension data controls. License records are retained to prevent duplicate issuance, enforce one-device activation and support lifetime licenses. Verification-code records expire or are cleared after use. Providers may process operational logs under their own retention terms.</p>
+
+  <h2>Your choices and deletion requests</h2>
+  <p>You can choose not to use Auto fill, not to activate VIP and not to submit a completed form. Custom field rules can be deleted individually. Clearing extension/browser data can remove a lifetime license credential; contact <a href="mailto:autofillvn@gmail.com">support</a> before doing so if VIP is active.</p>
+  <p>To ask about or request deletion of license-service records, email <a href="mailto:autofillvn@gmail.com">autofillvn@gmail.com</a> from the purchase email. The publisher may verify ownership and retain minimum records where required to prevent fraud, resolve disputes or comply with law. Device reset is not self-service.</p>
+
+  <h2>Children and changes</h2>
+  <p>AutoFill is a developer and QA tool and is not designed for children. If data practices materially change, this policy and the extension disclosures will be updated before the new practices begin.</p>
+  <p>For support, email <a href="mailto:autofillvn@gmail.com">autofillvn@gmail.com</a>.</p>
+</main>
+</body>
+</html>
